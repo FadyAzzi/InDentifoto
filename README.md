@@ -17,7 +17,7 @@
 ## What it is
 
 Years of photos end up spread across folders, phones, flash drives and
-external disks, and finding "every photo of Mum at the beach" means scrolling
+external disks, and finding "every photo of Mum" means scrolling
 through all of them.
 
 InDentifoto reads those folders and builds its own index. It recognises
@@ -202,11 +202,18 @@ Copyright © 2026 Fady Azzi. All rights reserved.
 
 ## NOTE
 
-The installer is not yet signed with a code-signing certificate, so Windows
-SmartScreen may show "Windows protected your PC" the first time. Choose
-**More info**, then **Run anyway**. Some anti-virus products or EDRs may also
-hold back the download of an unsigned exe.
+Some anti-virus products or EDRs might block the download of the exe file, as it
+is not yet signed with a code-signing certificate. You can download the zip file
+as a workaround.
 
-Please download the latest version from the "Releases" section on the right,
-or use the direct link:
+Windows SmartScreen may also show "Windows protected your PC" the first time.
+Choose **More info**, then **Run anyway**.
+
+Please download the latest exe or zip version from the "Releases" section on the
+right, or use the direct links below.
+
+Direct link to the exe is:
 https://github.com/FadyAzzi/InDentifoto/releases/latest/download/InDentifotoInstaller.exe
+
+Direct link to the zip is:
+https://github.com/FadyAzzi/InDentifoto/releases/latest/download/InDentifotoInstaller.zip
